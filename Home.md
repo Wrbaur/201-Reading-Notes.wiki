@@ -3,7 +3,7 @@ Welcome to the 201-Reading-Notes wiki!
 # Table of Contents
 ***
 
-***
+
 ## Prepwork:
 > 1. Reading Notes
 > 2. AI and Prompt Engineering
@@ -17,4 +17,4 @@ Welcome to the 201-Reading-Notes wiki!
 > 3. Issue Tracking System
 > 4. Troubleshooting Techniques
 > 5. Windows Command Line Tools 
-***
+
