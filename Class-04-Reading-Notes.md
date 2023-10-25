@@ -1,6 +1,6 @@
 # Troubleshooting Techniques
 
-**Reading**
+**Reading and Resource**
 [CompTIA A+ 220-902 Troubleshooting Methodology](https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/)
 
 ## Why is this important?
