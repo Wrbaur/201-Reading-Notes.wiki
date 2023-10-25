@@ -1,6 +1,6 @@
 # Troubleshooting Techniques
 
-# ** Reading**
+#** Reading**
 [CompTIA A+ 220-902 Troubleshooting Methodology](https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/)
 
 What should you do if multiple issues are happening simultaneously during troubleshooting?
