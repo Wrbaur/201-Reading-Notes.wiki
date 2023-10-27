@@ -29,5 +29,5 @@
 I think at its basic level you can think of Windows Defender as the doors to your home. Most everyone has one and they usually lock. This allows us to control the flow of people and things into our house (firewall and network settings. We often enjoy and like the things we have so if something is extra special or valuable sometimes we choose to put them behind another door or in a safe and hide them (file access). 
 
 
-#Bookmark and Review
+# Bookmark and Review
  [Article - How to use Windows Event Viewer](https://www.faqforge.com/windows/windows-10/what-is-event-viewer-and-how-to-use-it-in-windows-10/)
