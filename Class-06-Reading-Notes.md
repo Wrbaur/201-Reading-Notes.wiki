@@ -3,8 +3,7 @@
 ## Why this is important.
 - This will give us a better understanding of the systems already in place from Windows that are protecting our devices.
 
-## Readings
- and resource [Windows Defender Security Center](https://www.thewindowsclub.com/windows-defender-security-center)
+## Readings and resource [Windows Defender Security Center](https://www.thewindowsclub.com/windows-defender-security-center)
 
 
 ## What are the five main sections included in the Windows Defender Security Center, and what functionalities do they offer?
