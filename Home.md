@@ -13,3 +13,11 @@ Welcome to the 201-Reading-Notes wiki!
 > 4. [Troubleshooting Techniques](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-04-Reading-Notes)
 > 5. [Windows Command Line Tools](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-05-Reading-Notes)
 
+## Module 02 Windows Diagnostics
+
+> 6. [Windows Security Center]
+> 7. [ ]
+> 8. [ ]
+> 9. [ ]
+> 10. [ ]
+
