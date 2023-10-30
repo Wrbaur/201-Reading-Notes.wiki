@@ -15,7 +15,7 @@ Welcome to the 201-Reading-Notes wiki!
 
 ## Module 02 Windows Diagnostics
 
-> 6. [Windows Security Center] (https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-06-Reading-Notes)
+> 6. [Windows Security Center](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-06-Reading-Notes)
 > 7. [ ]
 > 8. [ ]
 > 9. [ ]
