@@ -1,16 +1,18 @@
 # OS Upgrade and Remote Access
 
-
 ## Readings & Resources 
 - [Should You Learn Powershell?](https://techthoughts.info/ps1-should-you-learn-powershell/)
 
 - [Who needs malware? IBM says most hackers just Powershell through boxes now, leaving little in the way of footprints](https://www.theregister.com/2019/02/26/malware_ibm_powershell/)
 
+## Why This is important. 
+- Its important to know that languages are different on different systems IE linux and Windows and what the difference is. 
+
 ## What is the difference between Bash and PowerShell?
 -
 
 ## In what scenarios or environments can you use PowerShell? Name some major platforms where PowerShell is supported.
--
+- 
 
 ## List at least three reasons why learning PowerShell could be beneficial for your career and environment.
 -
