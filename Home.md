@@ -16,7 +16,7 @@ Welcome to the 201-Reading-Notes wiki!
 ## Module 02 Windows Diagnostics
 
 > 6. [Windows Security Center](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-06-Reading-Notes)
-> 7. [ ]
+> 7. [OS Upgrade and Remote Access]
 > 8. [ ]
 > 9. [ ]
 > 10. [ ]
