@@ -16,7 +16,7 @@
 - They are ways to edit settings and fully customize programs that have data stored in the registry. 
 
 # What are some common tasks you can perform by editing the Windows Registry?
-- Clock users from running specific apps, Remove OneDrive from Explorer, some general customization for user preference. 
+- Clock users from running specific apps, Remove OneDrive from Explorer, and some general customization for user preference. 
 
 # Imagine you’re explaining the concept of the Windows Registry to someone who has never used a computer before. How would you make this explanation culturally relevant and relatable to their life experiences or background?
 - Imagine living in a hotel, every time you walk into your room at the end of the day things are always the same. This is the registry setting of the hotel. Now say you always find that you need an extra towel you can go down to the front desk and they will add a note to your account to have an extra towel. Now every time you get in you have your extra towel. 
