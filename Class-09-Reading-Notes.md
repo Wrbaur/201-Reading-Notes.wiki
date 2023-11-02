@@ -1,7 +1,6 @@
 # Readings: Workstation Deployment SOP
 
-## Reading
- & Resource [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
+## Reading & Resource [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
 
 ## Why this is important. 
 - Knowing that there is a standard process for things will create fewer errors in the future. You'll have a guide to know the policy and next steps. 
