@@ -18,6 +18,6 @@ Welcome to the 201-Reading-Notes wiki!
 > 6.  [Windows Security Center](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-06-Reading-Notes)
 > 7.  [OS Upgrade and Remote Access](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-07-Reading-Notes)
 > 8.  [Readings: System Log Analysis, Registry, Control Panel](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-08-Reading-Notes)
-> 9.  [Readings: Workstation Deployment SOP](  )
+> 9.  [Readings: Workstation Deployment SOP](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-09-Reading-Notes)
 > 10. [Imaging, Backup, and Recovery] (   )
 
