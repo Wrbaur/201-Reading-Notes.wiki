@@ -22,4 +22,4 @@ Welcome to the 201-Reading-Notes wiki!
 
 ## Module 03
 
-> 11. [Data Restoration, Startup Repair, and Secure Disposal](https://www.n-able.com/blog/ssd-data-recovery-best-practices)
+> 11. [Data Restoration, Startup Repair, and Secure Disposal](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-11-Reading-Notes)
