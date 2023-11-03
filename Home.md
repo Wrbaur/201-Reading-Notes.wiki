@@ -6,7 +6,6 @@ Welcome to the 201-Reading-Notes wiki!
 
 ## Module 01 Linux Diagnostics and IT Service and Delivery
 
-### Reading Assignments:
 > 1.  [Backup Your System](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-01-Reading-notes)
 > 2.  [Dev Tools](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-02-Reading-Notes)
 > 3.  [Issue Tracking System](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-03-Reading-Notes)
@@ -21,3 +20,6 @@ Welcome to the 201-Reading-Notes wiki!
 > 9.  [Readings: Workstation Deployment SOP](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-09-Reading-Notes)
 > 10. [Imaging, Backup, and Recovery](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-10-Reading-Notes  )
 
+## Module 03
+
+> 11. [Data Restoration, Startup Repair, and Secure Disposal](https://www.n-able.com/blog/ssd-data-recovery-best-practices)
