@@ -23,4 +23,4 @@ Welcome to the 201-Reading-Notes wiki!
 ## Module 03
 
 > 11. [Data Restoration, Startup Repair, and Secure Disposal](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-11-Reading-Notes)
-> 12. [Virtualizing a Router with pfSense]
+> 12. [Virtualizing a Router with pfSense](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-12-Reading-Notes)
