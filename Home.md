@@ -24,3 +24,6 @@ Welcome to the 201-Reading-Notes wiki!
 
 > 11. [Data Restoration, Startup Repair, and Secure Disposal](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-11-Reading-Notes)
 > 12. [Virtualizing a Router with pfSense](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-12-Reading-Notes)
+> 13. [Cloud Virtualization with AWS](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-13-Reading-Notes)
+> 14. [Malware Remediation Tools and Techniques](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-14-Reading-Notes)
+> 15. [Psychological Safety](https://github.com/Wrbaur/201-Reading-Notes/wiki/Class-15-Reading-Notes) 
