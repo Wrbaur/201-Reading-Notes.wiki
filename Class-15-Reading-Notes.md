@@ -1,4 +1,4 @@
-# Reading & Resource [What Google Learned From Its Quest to Build the Perfect Team]https://web.archive.org/web/20221125192300/https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html)
+# Reading & Resource [What Google Learned From Its Quest to Build the Perfect Team](https://web.archive.org/web/20221125192300/https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html)
 
 ## Why this is important.
 - The topic is important for a future cybersecurity professional or anyone entering a professional workspace. The ideas expressed can help create effective responses to incidents and a way to provide constructive feedback to team members. 
